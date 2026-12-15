@@ -7,4 +7,6 @@ EXP 1.2: compact season selector and floating Additional Stats category menu. Na
 
 EXP 1.2.1: matching native select controls; restore production navigation and body/main bottom spacing while retaining four tabs.
 
-EXP 1.2.2: app-shell bottom anchor, single bottom inset, measured scroll clearance, and bounded standalone iPhone viewport compensation. Device verification required.
+EXP 2.0: app-shell bottom anchor, single bottom inset, measured scroll clearance, and bounded standalone iPhone viewport compensation. Device verification required.
+
+EXP 2.0: skater and goalie profiles, jersey numbers, More Categories, weighted goalie totals, visible viewport navigation anchor. Historical goalie totals require recorded goalie assignment and valid shot counts.
