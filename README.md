@@ -6,3 +6,5 @@ EXP 1.1.1: season leaderboards and profiles display totals only; per-game averag
 EXP 1.2: compact season selector and floating Additional Stats category menu. Native select uses browser system picker; additional menu is simulated.
 
 EXP 1.2.1: matching native select controls; restore production navigation and body/main bottom spacing while retaining four tabs.
+
+EXP 1.2.2: app-shell bottom anchor, single bottom inset, measured scroll clearance, and bounded standalone iPhone viewport compensation. Device verification required.
