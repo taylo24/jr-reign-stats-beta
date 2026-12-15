@@ -4,3 +4,5 @@ Experimental baseline EXP 1.0 from production V4.4.1. Deploy only to a separate 
 EXP 1.1.1: season leaderboards and profiles display totals only; per-game averages remain in individual Additional Statistics.
 
 EXP 1.2: compact season selector and floating Additional Stats category menu. Native select uses browser system picker; additional menu is simulated.
+
+EXP 1.2.1: matching native select controls; restore production navigation and body/main bottom spacing while retaining four tabs.
