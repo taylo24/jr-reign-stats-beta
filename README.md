@@ -10,3 +10,5 @@ EXP 1.2.1: matching native select controls; restore production navigation and bo
 EXP 2.0: app-shell bottom anchor, single bottom inset, measured scroll clearance, and bounded standalone iPhone viewport compensation. Device verification required.
 
 EXP 2.0: skater and goalie profiles, jersey numbers, More Categories, weighted goalie totals, visible viewport navigation anchor. Historical goalie totals require recorded goalie assignment and valid shot counts.
+
+EXP 2.2: compact always-visible live stats card with subdued rectangular toggles and manual Edit mode. Scoring History captures new goal events with scorer, assists and on-ice assignments, supports event corrections, and is retained in game records and undo snapshots. Older goals without event detail cannot be reconstructed. Participation controls and confirmation are hidden; previously recorded participation is retained and unverified records remain unverified. Navigation layout and diagnostics from EXP 2.1.1 are retained pending on-device measurements.
