@@ -1,2 +1,6 @@
 # Jr. Reign Stats Beta
 Experimental baseline EXP 1.0 from production V4.4.1. Deploy only to a separate repository and Pages path; never overwrite production. Storage keys and cache cleanup namespace are independent. Restore a copy of a production backup if desired. Verify on device before use.
+
+EXP 1.1.1: season leaderboards and profiles display totals only; per-game averages remain in individual Additional Statistics.
+
+EXP 1.2: compact season selector and floating Additional Stats category menu. Native select uses browser system picker; additional menu is simulated.
