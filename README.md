@@ -17,6 +17,4 @@ EXP 2.2.2: independent compact navigation dock, measured visible viewport and si
 
 EXP 2.2.3: controlled opaque status-bar test. Use black iOS status bar, fixed black theme color, default viewport fitting and no extra top body inset. Navigation CSS, dialog safe-area guards and storage keys are unchanged. Existing iOS home-screen installations may retain old status-bar metadata until reinstalled; back up Beta data before reinstalling.
 
-EXP 3.0: broadcast scorebug on Live, optional locally stored opponent logo uploads under Opponent Teams & Logos, report-width read-only stats, goalie panel above Scoring History in both views, and three pixels of internal navigation bottom clearance. Standard non-translucent 2.2.3 viewport preserved. Opponent logos are not bundled.
-
-EXP 3.0: fixed scoreboard logo/name zones, gray SOG, 49px controls and 9px row separation. Existing beta storage unchanged. Replace opponent images separately in Settings.
+EXP 2.2.4: broadcast scorebug on Live, optional locally stored opponent logo uploads under Opponent Teams & Logos, report-width read-only stats, goalie panel above Scoring History in both views, and three pixels of internal navigation bottom clearance. Standard non-translucent 2.2.3 viewport preserved. Opponent logos are not bundled.
