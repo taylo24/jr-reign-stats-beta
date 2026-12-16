@@ -13,4 +13,4 @@ EXP 2.0: skater and goalie profiles, jersey numbers, More Categories, weighted g
 
 EXP 2.2: compact always-visible live stats card with subdued rectangular toggles and manual Edit mode. Scoring History captures new goal events with scorer, assists and on-ice assignments, supports event corrections, and is retained in game records and undo snapshots. Older goals without event detail cannot be reconstructed. Participation controls and confirmation are hidden; previously recorded participation is retained and unverified records remain unverified. Navigation layout and diagnostics from EXP 2.1.1 are retained pending on-device measurements.
 
-EXP 2.2.1: independent compact navigation dock, measured visible viewport and single safe-area allowance; 44px-high production-style manual counters, with plain names and totals. iOS standalone positioning requires device verification.
+EXP 2.2.2: independent compact navigation dock, measured visible viewport and single safe-area allowance; 44px-high production-style manual counters, with plain names and totals. iOS standalone positioning requires device verification.
